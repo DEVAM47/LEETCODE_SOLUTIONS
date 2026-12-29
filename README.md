@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0004-median-of-two-sorted-arrays) |
 | [0064-minimum-path-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0090-subsets-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0162-find-peak-element) |
@@ -258,11 +259,13 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0090-subsets-ii) |
 | [0494-target-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
