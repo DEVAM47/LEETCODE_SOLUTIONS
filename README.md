@@ -9,6 +9,7 @@
 | [0039-combination-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0047-permutations-ii) |
 | [0064-minimum-path-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0090-subsets-ii) |
@@ -131,6 +132,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0047-permutations-ii) |
 | [1552-magnetic-force-between-two-balls](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/1552-magnetic-force-between-two-balls) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sliding Window
@@ -265,6 +267,7 @@
 | [0039-combination-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0216-combination-sum-iii) |
