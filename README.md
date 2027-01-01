@@ -56,6 +56,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -346,4 +347,8 @@
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0064-minimum-path-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/DEVAM47/LEETCODE_SOLUTIONS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
